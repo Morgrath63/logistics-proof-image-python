@@ -1,0 +1,19 @@
+# logistics-proof-image-python
+
+> Generate and store shipment proof images after a typed delivery decision.
+
+## What this repository proves
+
+User outcome: A compact typed workflow that decides delivery eligibility before generating and storing a shipment image.
+Use case: shipment-proof-images
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: images.generations
+Runnable entry points: see README.md
+Verification sources: `tests/test_shipment_proof.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
